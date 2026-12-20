@@ -1,0 +1,551 @@
+text,intent
+mochi birthday brp ya kak?,tanya_produk
+isi 1 box dimsum mentai ada brp pcs sih,tanya_produk
+aman gak dimsum keju buat bocil umur 4 tahun,tanya_produk
+bedanya mochi mix sm birthday tuh apa ya kak,tanya_produk
+ready gak dimsum ori hari ini?,tanya_produk
+tiramis tahan brp hari kalo ditaro di kulkas?,tanya_produk
+kalo dimsum udah dibeli bisa disimpen di freezer gak?,tanya_produk
+buka jam brp aja kak? hari minggu buka gak,tanya_produk
+"lokasinya dmn ya, bisa ambil langsung gak",tanya_produk
+ongkir ke luar sumedang brp ya,tanya_produk
+bisa bayar pake qris gak kak?,tanya_produk
+"cara pesennya gmn sih kak, lewat wa aja?",tanya_produk
+pangsit ayam isinya apa aja kak,tanya_produk
+rasa mochi mix ada apa aja blm tau nih,tanya_produk
+yg lebih gurih antara mentai sm keju yg mana kak,tanya_produk
+Apakah Tiramisu Classic hari ini masih tersedia? Terima kasih.,tanya_produk
+"Permisi, berapa harga satu porsi Dimsum Original?",tanya_produk
+"Selamat pagi, boleh saya tahu jam operasional Teman Mulut?",tanya_produk
+Apakah Pangsit Ayam Anda terasa pedas dan aman dikonsumsi anak-anak? Terima kasih.,tanya_produk
+Saya ingin mengetahui perbedaan antara Dimsum Mentai dan Dimsum Keju.,tanya_produk
+Berapa lama Tiramisu Classic dapat bertahan jika disimpan di lemari es?,tanya_produk
+"Selamat sore, apakah tersedia pembayaran melalui QRIS atau transfer bank?",tanya_produk
+Mohon informasi mengenai ongkos kirim untuk pengiriman dalam wilayah Sumedang.,tanya_produk
+Bolehkah saya mengetahui isi satu kotak Mochi Mix? Terima kasih.,tanya_produk
+"Mohon maaf, apakah Dimsum Keju sedang kosong hari ini?",tanya_produk
+Saya ingin bertanya mengenai cara melakukan pemesanan produk Anda.,tanya_produk
+Di mana lokasi toko Anda berada? Terima kasih.,tanya_produk
+"Untuk Pangsit Ayam yang sudah dibeli, bagaimana cara penyimpanan yang tepat agar tetap awet?",tanya_produk
+"Mohon info harga Mochi Mix per kotak, terima kasih.",tanya_produk
+Apakah toko masih buka sampai malam ini?,tanya_produk
+harga dimsm mentai brp,tanya_produk
+isi brp pcs sih mochi birthday,tanya_produk
+pangsit ayam pedes gk,tanya_produk
+tiramsu ready gk skrg,tanya_produk
+dimsm ori sm keju bedanya apa,tanya_produk
+bs pake qris gk,tanya_produk
+ongkir sumedang kota brp,tanya_produk
+buka jam brp hr ini,tanya_produk
+mochi mix tahan brp hari,tanya_produk
+dimsm keju aman ga buat anak,tanya_produk
+cr pesennya gmn,tanya_produk
+lokasi dmn sih,tanya_produk
+tiramsu clasic isinya apa aja,tanya_produk
+pangsit ayam sehari bs tahan ga,tanya_produk
+rasa yg ada di mochi bday apa aja,tanya_produk
+bisa tf bank gk,tanya_produk
+dimsm mentai pedes gk,tanya_produk
+ada stok gk mochi mix,tanya_produk
+dimsm ori 1 porsi isi brp,tanya_produk
+kirim ke luar kota bs gk,tanya_produk
+KAK DIMSUM KEJU READY GAK HARI INI???,tanya_produk
+mochi birthday harganya berapa yaa kaak 🥺,tanya_produk
+"Tiramisunya enak bgtt kak, tahan berapa hari yaa di kulkas?",tanya_produk
+PANGSIT AYAM ITU PEDAS NGGAK SIH,tanya_produk
+Kak Dimsum Mentai sm Original lebih enak yg mana yaa 😋,tanya_produk
+BUKA SAMPE JAM BERAPA KAAK,tanya_produk
+Ongkirnya mahal gak yaa kak kalo ke kecamatan lain?,tanya_produk
+Mochi Mix isinya ada berapa biji kaakk 😍,tanya_produk
+bisa bayar pakai QRIS atau transfer doang yaaa,tanya_produk
+DIMSUM ORI AMAN GAK BUAT BAYI 1 TAHUN,tanya_produk
+"Share lokasi toko dong kaak, biar gampang nyarinya 📍",tanya_produk
+Tiramisu Classic masih ada gak yaa hari ini kaak,tanya_produk
+Hari Minggu buka gak sihh kak?,tanya_produk
+Pangsit ayamnya bisa dibekuin gak yaa kak,tanya_produk
+MOCHI BIRTHDAY BEDANYA SAMA MOCHI MIX APA SIH,tanya_produk
+Kaak dimsum keju kejunya beneran keju bukan yaa 🧀,tanya_produk
+Cara order nya lewat WA doang kah kaak,tanya_produk
+"Dimsum Mentai-nya pedes gak yaa, soalnya suka kepedesan 😅",tanya_produk
+TIRAMISU 1 CUP ISINYA BERAPA GRAM KAK,tanya_produk
+Punya menu lain selain dimsum gak yaa kak?,tanya_produk
+"punten teh, dimsum mentai teh pedes teu?",tanya_produk
+isina mochi birthday teh aya sabaraha biji?,tanya_produk
+"teh tiramisu mah tahan sabaraha poe di kulkas, hatur nuhun",tanya_produk
+atuh dimsum keju aman teu keur budak leutik?,tanya_produk
+"atuh mochi mix mah ready teu teh, sok sering habis soalna",tanya_produk
+ari poe minggu mah buka teu teh? sabaraha jam?,tanya_produk
+"lokasina di mana atuh teh, bisa ambil langsung teu?",tanya_produk
+ongkir ka luar Sumedang mah sabaraha ya teh,tanya_produk
+pangsit ayam mah pedes teu teh? hatur nuhun,tanya_produk
+"bisa bayar QRIS teu teh, atawa kudu transfer?",tanya_produk
+bedana dimsum original jeung keju teh naon ya punten,tanya_produk
+mochi birthday mah cocok keur acara ulang tahun budak teu teh?,tanya_produk
+atuh teh dimsum ori ready teu poe ieu?,tanya_produk
+"kumaha cara mesenna teh, lewat WA wae?",tanya_produk
+tiramisu classic isina naon wae atuh teh,tanya_produk
+dimsum mentai mah isina daging naon teh?,tanya_produk
+"hatur nuhun sateh, pangsit ayam bisa disimpen di freezer teu?",tanya_produk
+aya sabaraha rasa nya mochi mix teh,tanya_produk
+transfer bank na ka bank naon wae teh?,tanya_produk
+dimsum keju mah sapaket na aya sabaraha biji teh,tanya_produk
+"Aku mau bikin kejutan buat ulang tahun anak minggu depan. Mochi Birthday itu isinya apa aja ya, dan tahan berapa lama?",tanya_produk
+"Anakku umur 3 tahun suka banget dimsum. Dimsum keju ini aman gak ya buat dia, atau ada bumbu yang pedas?",tanya_produk
+"Tadi temen kantor kasih tiramisu dari sini, enak banget. Itu Tiramisu Classic bukan ya, dan biasanya ready tiap hari gak?",tanya_produk
+"Saya tinggal agak jauh dari pusat kota Sumedang. Kira-kira ongkir ke daerah saya mahal gak ya, dan pakai kurir apa saja?",tanya_produk
+Soalnya suami gak bisa makan pedas sama sekali. Dimsum mentai sama pangsit ayam ada yang pedas gak ya?,tanya_produk
+"Kemarin lihat di story, kayaknya ada mochi baru. Itu Mochi Mix atau Birthday ya, bedanya apa?",tanya_produk
+"Hari Sabtu ini saya kerja sampai sore. Toko buka sampai jam berapa ya, dan hari libur tetap buka?",tanya_produk
+"Perjalanan ke luar kota sekitar enam jam. Dimsum original kuat gak ya tanpa kulkas, atau harus dingin terus?",tanya_produk
+"Dompet digital saya cuma ada QRIS doang, belum punya m-banking. Bisa bayar pakai QRIS gak ya, atau wajib transfer?",tanya_produk
+"Baru nemu akun kalian dari rekomendasi temen. Cara pesannya gimana ya, lewat chat ini aja atau ada form?",tanya_produk
+Tiramisu Classic yang dibeli temen katanya lembut banget. Itu pakai alkohol gak ya? Soalnya keluarga saya muslim semua.,tanya_produk
+Besok pagi ada arisan di rumah. Dimsum keju sama mentai biasanya ready dari pagi atau habis duluan ya?,tanya_produk
+"Pertama kali lihat Pangsit Ayam di sini. Itu pangsit goreng atau rebus, dan isinya ayam semua gak?",tanya_produk
+"Ibu saya punya alergi seafood. Dimsum mentai ada campuran udang atau ikan gak ya, mohon dijelaskan.",tanya_produk
+"Sering lewat Sumedang tapi belum tahu tokonya. Lokasinya di sebelah mana ya, bisa ambil langsung di tempat?",tanya_produk
+"Selamat siang, saya ingin bertanya tentang Mochi Mix. Isi satu kotaknya berapa buah, dan apakah tahan beberapa hari di suhu ruang?",tanya_produk
+Kulkas di rumah lagi penuh banget nih. Dimsum yang udah matang bisa tahan berapa jam di suhu ruangan ya?,tanya_produk
+"Dulu pernah coba dimsum ori dan suka. Katanya ada varian baru, apa itu Dimsum Mentai, dan rasanya gimana?",tanya_produk
+"Anak saya lagi diet gula dari dokter. Tiramisu Classic itu manis banget gak ya, atau manisnya biasa aja?",tanya_produk
+"Teman saya tinggal di kota sebelah. Kalau kirim ke sana ongkirnya dihitung per jarak, dan ada layanan antar hari yang sama?",tanya_produk
+pesen mochi mix 2 dong,pemesanan
+"Selamat siang, saya ingin memesan Tiramisu Classic sebanyak 3 box. Terima kasih.",pemesanan
+dimsum ori 1 porsi,pemesanan
+kak aku mau pesen pangsit ayam 2 sm dimsum keju 1 ya,pemesanan
+"Selamat sore, saya ingin memesan Dimsum Mentai 2 porsi dan Mochi Mix 1 box untuk diambil pukul empat sore.",pemesanan
+mau pesan dong,pemesanan
+order tiramis 4 pcs yg dingin ya min,pemesanan
+"kaya kemarin ya, 2 porsi sm yg kemarin",pemesanan
+"Selamat pagi, saya ingin memesan Mochi Birthday satu box untuk acara ulang tahun anak saya besok siang.",pemesanan
+pesen dimsum mentai 3 sausnya dipisah ya,pemesanan
+beli mochi 1 pcs aja kak,pemesanan
+"Halo, saya mau pesan seperti pesanan saya yang terakhir ya. Terima kasih.",pemesanan
+"min pesen dimsum ori 2, dimsum keju 2, pangsit ayam 1, tiramis 1 ya blm ambil dulu jam 5 baru ke sana",pemesanan
+pangsit ayam dua porsi tidak pedas ya kak,pemesanan
+"Selamat siang, saya ingin memesan Tiramisu Classic dua box untuk acara arisan hari Sabtu.",pemesanan
+bsk aku ambil mochi mix 3 box buat acara kantor ya kak,pemesanan
+"mau order dimsum keju 5 porsi, gak pake saus ya",pemesanan
+"Permisi, saya mau pesan Pangsit Ayam 1 porsi dan Dimsum Original 1 porsi, tolong sausnya dipisahkan. Terima kasih.",pemesanan
+"yg kemarin lagi dong kak, 3 box ya",pemesanan
+"pesen 2 mochi birthday sm 1 tiramis buat besok sore, ambil jam 3 ya",pemesanan
+"Halo kak, saya ingin memesan dimsum mentai tiga porsi untuk dikirim besok pagi sebelum jam sepuluh.",pemesanan
+tiramis 1,pemesanan
+"mau pesen dong kak, blm tau mau apa tp pokoknya mau beli",pemesanan
+"Selamat malam, saya ingin memesan Mochi Mix dua box, Dimsum Keju satu porsi, dan Tiramisu Classic satu box. Terima kasih banyak.",pemesanan
+"order pangsit ayam 4 porsi ya min, yg gak pedas semua",pemesanan
+"samain kaya pesenan minggu lalu ya kak, buat acara besok",pemesanan
+beli dimsum ori 10 pcs bwt hajatan lusa bisa gak kak,pemesanan
+"Selamat siang, saya ingin pesan Mochi Birthday satu box dan Dimsum Mentai dua porsi untuk acara keluarga hari Minggu.",pemesanan
+"pesen mochi mix 1 box sm pangsit ayam 2 porsi, ambil jam 7 malem ya",pemesanan
+"Selamat pagi, saya mau memesan seperti biasa ya, Kak. Tolong disiapkan untuk besok. Terima kasih.",pemesanan
+mochi mix 2 pesenan,pemesanan
+tiramsu 3 box,pemesanan
+dimsm ori 5,pemesanan
+pesen pangsit ayam 2 porsi ambil jam 3,pemesanan
+dimsm mentai 1 sm tiramsu 1,pemesanan
+mochi birthdy 1 bsk,pemesanan
+pesenan kaya kmrn,pemesanan
+mau pesen,pemesanan
+dmsum keju 4 porsi ga pedes,pemesanan
+pngsit ayam 3 dimsm ori 2 mochi mix 1,pemesanan
+tiramsu 2 ambil sore,pemesanan
+mochi mix 1 pcs,pemesanan
+psen dimsm mentai 6 saus pisah,pemesanan
+tirmisu clasic 1 box bsk siang,pemesanan
+ordr pangsit ayam 5,pemesanan
+dimsm ori 2 keju 2 mentai 2,pemesanan
+mau beli mochi birthdy 2 buat acra,pemesanan
+kmrn pesen apa lg ya samain aja,pemesanan
+pangsit ayam tiga,pemesanan
+mochi mix 2 tiramsu 1 dimsm keju 1 pangsit ayam 1,pemesanan
+PESEN DIMSUM MENTAI 3 PORSI YA KAK,pemesanan
+kaak pesen tiramisu classic 2 box yaa 😍,pemesanan
+MAU PESEN PANGSIT AYAM 4 SAMA DIMSUM KEJU 2 PLISS,pemesanan
+Kak mau mochi birthday 1 yaa buat besok enak bgtt pasti 🎂,pemesanan
+DIMSUM ORI 10 PCS BUAT NGEMIL,pemesanan
+"kaak pesen yang kemarin lagi yaa, bgtt enaknya 🤤",pemesanan
+Mau pesen dongg kaak 🙏,pemesanan
+TIRAMISU 3 BOX AMBIL JAM 5 YA,pemesanan
+"pesen dimsum mentai 2 sama mochi mix 2 yaa kaak, sausnya dipisah 😋",pemesanan
+"Halo kaak, order pangsit ayam 2 porsi tidak pedas yaa",pemesanan
+MOCHI BIRTHDAY 2 BUAT ACARA LUSA!!,pemesanan
+"laper bgtt, mau tiramis 1 sama dimsum keju 1 yaa kak 😭",pemesanan
+PESEN SEMUA MENU DIMSUM MASING2 2 PORSI KAK,pemesanan
+"MOCHI MIX 1 BOX AJA YAA KAAK, AMBIL NANTI MALEM",pemesanan
+ORDER PANGSIT AYAM 6 PORSI BUAT ARISAN BESOK YA,pemesanan
+yaa kak pesen tiramisu classic 1 dimsum ori 1 mochi mix 1 🥰,pemesanan
+SAMAIN KAYAK PESENAN MINGGU LALU YA KAK,pemesanan
+Dimsum keju 3 porsi yaa kaak jangan lupa sausnya pisah 🙏,pemesanan
+MAU BELI MOCHI 4 PCS,pemesanan
+"nobar nanti malem, pesen dimsum mentai 5 yaa kakk 🔥",pemesanan
+"punten teh, pesen dimsum keju 3 porsi",pemesanan
+atuh teh mochi mix 2 box we ya,pemesanan
+"hatur nuhun, abdi pesen tiramisu 1 sama pangsit ayam 2 nya",pemesanan
+"dimsum ori 4 porsi atuh teh, ambil jam 3 nya",pemesanan
+"punten kang, mau mochi birthday 1 buat besok mah",pemesanan
+"pesen pangsit ayam 2 teh, sausnya mah dipisah wae",pemesanan
+"pesenan kemarin lagi atuh teh, hatur nuhun",pemesanan
+"abdi mau pesen teh, punten",pemesanan
+"dimsum mentai 2 sama tiramisu 2 teh, buat acara besok mah",pemesanan
+"mochi mix 3 box atuh kang, ambil sore nya",pemesanan
+"pangsit ayam 5 porsi teh, ulah pedes nya",pemesanan
+"hatur nuhun teh, pesen dimsum keju 1 sama dimsum mentai 1 nya",pemesanan
+"abdi pesen tiramisu classic 2 box nya, punten teh",pemesanan
+"mochi birthday 2 teh buat hajatan lusa mah, bisa nya",pemesanan
+"atuh teh kaya biasa wae, 2 porsi nya",pemesanan
+"dimsum ori 6 pcs sama pangsit ayam 2 porsi, punten kang",pemesanan
+"penasaran mah, mochi mix 1 pcs we teh",pemesanan
+"pesen tiramisu 1 box teh, ambil jam 4 nya, hatur nuhun",pemesanan
+"abdi hoyong mesen dimsum keju 3 nya, punten teh",pemesanan
+"dimsum mentai 4 teh atuh, sausnya pisah mah, hatur nuhun",pemesanan
+Besok anak saya ulang tahun di rumah. Saya mau pesan mochi birthday 2 box ya. Ambil jam sepuluh pagi.,pemesanan
+Kemarin saya beli dimsum mentai buat keluarga dan semuanya suka. Hari ini mau pesan lagi 4 porsi ya.,pemesanan
+"Lagi ada arisan di rumah hari Sabtu, ibu-ibu minta camilan. Saya pesan tiramisu classic 3 box sama dimsum ori 2 porsi.",pemesanan
+Kantor lagi ada rapat sampai sore jadi saya baru bisa ambil jam enam. Tolong siapkan pangsit ayam 3 porsi ya.,pemesanan
+"Saya belum pernah coba tapi katanya enak. Mau pesan dimsum keju 1 porsi dulu, sausnya dipisah ya.",pemesanan
+"Anak saya gak suka pedas. Jadi tolong pangsit ayam 2 porsi dibuat tidak pedas, sama mochi mix 1 box ya.",pemesanan
+"Teman-teman mau datang nanti malam dan belum ada makanan. Saya pesan dimsum ori 3 porsi, dimsum mentai 3 porsi, tiramisu 1 box.",pemesanan
+"Minggu lalu saya pesan buat acara keluarga dan pas banget. Besok ada acara lagi, tolong siapkan pesanan yang sama ya.",pemesanan
+"Halo, saya mau pesan buat acara besok. Tolong dicatat dulu ya, nanti saya sebutkan menunya.",pemesanan
+"Pagi-pagi saya harus berangkat kerja jam tujuh. Mau pesan mochi mix 2 box, ambil malam ini ya.",pemesanan
+Ibu saya lagi ulang tahun dan suka tiramisu. Tolong siapkan tiramisu classic 1 box buat besok siang ya.,pemesanan
+Tadi saya lihat story dan langsung ngiler. Mau pesan dimsum mentai 2 porsi sama pangsit ayam 1 porsi ya.,pemesanan
+"Lusa ada pengajian di rumah, tamunya sekitar dua puluh orang. Mau pesan dimsum keju 10 porsi dan mochi mix 3 box.",pemesanan
+"Barusan saya cek ternyata stok camilan di rumah habis. Pesan pangsit ayam 2 porsi dong, sausnya dipisah ya.",pemesanan
+"Suami saya request dimsum ori lagi. Tolong siapkan 5 porsi ya, ambil jam empat sore besok.",pemesanan
+"Buat dibawa ke acara reunian hari Minggu, saya pesen mochi birthday 2 box sama tiramisu classic 2 box ya.",pemesanan
+"Hari ini saya pulang telat jadi gak sempat masak. Mau pesan dimsum mentai 3 porsi, ambil jam delapan malam ya.",pemesanan
+Waktu itu saya pesan beberapa menu dan semuanya habis. Besok mau pesan lagi seperti pesanan terakhir ya.,pemesanan
+"Lagi ngadain syukuran kecil-kecilan. Pesan pangsit ayam 4 porsi, dimsum keju 4 porsi, sama mochi mix 2 box ya.",pemesanan
+Dari kemarin si kecil minta mochi terus. Jadi saya mau pesan mochi mix 1 box buat hari ini ya.,pemesanan
+bujet 50rb enaknya beli apa ya,rekomendasi_paket
+"selamat siang, saya ingin membeli menu dengan anggaran 100.000, kira-kira apa yang cocok?",rekomendasi_paket
+"sm temen 4 org, duit 80k, pesen apa ya biar kenyang",rekomendasi_paket
+"pengen yg manis2 doang, ada saran gak",rekomendasi_paket
+"Selamat sore, mohon rekomendasi paket untuk arisan keluarga sekitar 15 orang dengan dana 300 ribu. Terima kasih.",rekomendasi_paket
+kombinasi favorit pelanggan apa sih kak,rekomendasi_paket
+"aku gak suka pedes, enaknya dimsum rasa apa sm mochi ya",rekomendasi_paket
+"untuk ulang tahun anak saya, bisa disarankan menu yang cocok dengan budget 150.000?",rekomendasi_paket
+"duit cuma 30 ribu, bisa dpt apa aja",rekomendasi_paket
+"kantor mau ada rapat besok, 10 orang, bujet 200k. paket apa yg pas kak?",rekomendasi_paket
+"ngemil bareng 3 temen enaknya pesen apa, budget 60rb an",rekomendasi_paket
+"Selamat siang, saya ingin bertanya kombinasi menu yang paling sering dipesan.",rekomendasi_paket
+"ada saran paket gurih2 gitu gak, bujet 45.000",rekomendasi_paket
+"tiramis sm dimsum ori cocok dipaketin gak? buat berdua, 70rb",rekomendasi_paket
+"mohon bantuannya, saya mencari paket untuk acara arisan RT dengan anggaran 500.000",rekomendasi_paket
+rekomen dong,rekomendasi_paket
+"blm tau mau beli apa, bujet 25k, sendirian aja",rekomendasi_paket
+"untuk hadiah ulang tahun teman kantor, menu apa yang bagus ya? Dana sekitar 120 ribu.",rekomendasi_paket
+"yg paling worth it buat sharing 5 orang apa kak, maksimal 100rb",rekomendasi_paket
+"saya kurang suka makanan manis, kira-kira kombinasi apa yang cocok dengan dimsum?",rekomendasi_paket
+pangsit ayam digabung apa enaknya? bujet 55 ribu,rekomendasi_paket
+"kak ada paket hemat buat nemenin nonton bareng gak, 6 orang, 90k",rekomendasi_paket
+"Selamat pagi, bisakah Anda menyarankan paket untuk 8 orang dengan anggaran 250.000? Terima kasih banyak.",rekomendasi_paket
+"lg pengen yg creamy sm manis, bingung milih, saranin dong",rekomendasi_paket
+"ultah ortu minggu depan, 12 org, budget 350rb, menu apa yg cocok",rekomendasi_paket
+"saya ingin memesan untuk rapat kantor, mohon rekomendasi kombinasi menu yang tidak pedas",rekomendasi_paket
+60.000 dpt kombinasi apa aja nih?,rekomendasi_paket
+mau yg mentai2 gitu tapi bingung digabung apa buat 2 org,rekomendasi_paket
+"menurut kakak, paket apa yang paling cocok untuk acara arisan ibu-ibu dengan bujet 400 ribu?",rekomendasi_paket
+"bingung pesen apa, kasih pilihan paket 100k buat ngemil sore dong",rekomendasi_paket
+budget 50rb enaknya apa,rekomendasi_paket
+brp orng 4 bujet 100k pesen apa,rekomendasi_paket
+tiramsu sm dimsm paketin dong 70rb,rekomendasi_paket
+mau yg gak pedes sih apa,rekomendasi_paket
+buat arisan 20 orng pesenan apa yg pas,rekomendasi_paket
+30 ribu dpt apa aja,rekomendasi_paket
+dimsm keju sama mochi cocok gak buat brdua,rekomendasi_paket
+paket ultah bujet 150k,rekomendasi_paket
+ngemil bareng 5 org pesen apa enaknya,rekomendasi_paket
+pngen manis2 aja 45.000 dpt apa,rekomendasi_paket
+pangsit ayam digabung apa enaknya,rekomendasi_paket
+paket kantor 8 org brp aja yg dipesen 200k,rekomendasi_paket
+favorit pelanggan apa sih,rekomendasi_paket
+bujet 60 ribu buat sendiri apa yg pas,rekomendasi_paket
+yg gurih gurih 35k,rekomendasi_paket
+kombinasi dimsm mentai sm apa biar gak enek,rekomendasi_paket
+mochi birthday sama apa ya buat ultah 10 org,rekomendasi_paket
+rekomen dong blm tau pesen apa,rekomendasi_paket
+80rb buat 3 org kira2 apa,rekomendasi_paket
+tiramsu classic ditemenin apa yaa 55k,rekomendasi_paket
+HALOO ADA PAKET BUAT ARISAN GAK 25 ORANG BUDGET 400RB,rekomendasi_paket
+kaak rekomendasiin dong bgtt lg pengen yg manis 😍,rekomendasi_paket
+BUDGET 50K DAPET APA AJA NIH,rekomendasi_paket
+"yaa kak aku mau yg gurih tapi gak pedes bgtt, apa yaa enaknya?",rekomendasi_paket
+PAKET FAVORIT APA KAK PENASARAN BGTT,rekomendasi_paket
+"ulangtahun adekku besok kaak, bujet 120rb enaknya apa yaa 🎂",rekomendasi_paket
+"Kak!! Mau ngemil bareng 4 temen, saranin paket yg hemat dong 🙏",rekomendasi_paket
+DIMSUM KEJU SAMA MOCHI COCOK GAK DIPAKETIN???,rekomendasi_paket
+"aduh bingung bgtt pesen apa, bujet 75 ribu buat 3 orang yaa kaak",rekomendasi_paket
+PAKET KANTOR 15 ORANG BUDGET 300.000 APA AJA YA,rekomendasi_paket
+"pengen yg creamy2 bgtt kak, tiramisu sm apa yaa enaknya 🤤",rekomendasi_paket
+kakk paket hemat ada gak? bujet cuma 25k nih 😭,rekomendasi_paket
+REKOMENDASI DONG KAK BINGUNG,rekomendasi_paket
+"Hai kaak, buat acara arisan ibu2 enaknya pesen apa yaa?",rekomendasi_paket
+"bujet 90.000 buat 6 orang kaak, bagusnya kombinasi apa yaa 😋",rekomendasi_paket
+YG PALING LAKU APA BUAT DIPAKETIN BARENG KAK,rekomendasi_paket
+"mau yg anti pedes yaa kak, dimsum rasa apa yg aman bgtt?",rekomendasi_paket
+ULTAH KANTOR BESOK BUDGET 250K PAKET APA KAK,rekomendasi_paket
+"yaaa kak aku cuma mau nyobain dikit, 40rb enaknya apa?",rekomendasi_paket
+kaak pangsit ayam sm dimsum ori digabung gpp gak? bujet 65k,rekomendasi_paket
+"punten teh, budget 50rb enaknya pesen apa atuh",rekomendasi_paket
+teh rekomendasi atuh paket buat arisan 12 orang,rekomendasi_paket
+"hatur nuhun sateuacanna, mau tanya paket ngemil bareng 4 orang bujet 80 ribu",rekomendasi_paket
+"aku mah gak kuat pedes teh, dimsum yg mana yg aman atuh",rekomendasi_paket
+"punten kang, aya paket hemat gak buat ulang tahun? bujet 100k",rekomendasi_paket
+mochi sama tiramisu mah cocok teu dipaketin teh?,rekomendasi_paket
+"atuh teh bingung mau pesen apa, kasih saran paket 60rb dong",rekomendasi_paket
+"teh, kantor mah ada acara besok 10 orang, paket apa nu pas?",rekomendasi_paket
+"pengen nu amis teh, bujet 45.000 enaknya apa",rekomendasi_paket
+"hatur nuhun teh, tolong saranin kombinasi favorit pelanggan mah apa",rekomendasi_paket
+"punten, buat 2 orang bujet 70k paket naon nu pas?",rekomendasi_paket
+"dimsum mentai mah enak, digabung sama apa atuh teh biar pas",rekomendasi_paket
+teh paket arisan RT 30 orang budget 500rb enaknya naon wae,rekomendasi_paket
+"abdi hoyong ngemil bareng babaturan, 5 orang, 90rb, aya saran teh?",rekomendasi_paket
+"atuh teh yg gurih gurih mah apa aja, bujet 35 ribu",rekomendasi_paket
+"punten teh, mau kasih kado ultah buat ibu, enaknya mochi birthday sama apa",rekomendasi_paket
+"teh paket buat 3 orang mah yg kenyang apa ya, bujet 85k",rekomendasi_paket
+"hatur nuhun, saya mau pesen buat rapat kantor 20 orang, saranin atuh paket 350.000",rekomendasi_paket
+"pangsit ayam mah favorit, digabungin sama naon enaknya teh",rekomendasi_paket
+teh 25rb mah dapet naon wae nya,rekomendasi_paket
+"Besok keluarga saya mau kumpul di rumah, ada sekitar 8 orang. Bingung pesan apa, bujet sekitar 200 ribu, ada saran?",rekomendasi_paket
+Anak saya ulang tahun lusa dan teman-temannya bakal datang sekitar 10 anak. Kira-kira paket apa yang cocok dan tidak pedas?,rekomendasi_paket
+"Kantor lagi ada rapat panjang sore ini. Pengen pesen cemilan buat 12 orang, bujet 250k, sebaiknya kombinasi apa ya?",rekomendasi_paket
+"Aku lagi pengen yang manis banget soalnya hari ini capek. Budget cuma 40rb, enaknya pesen apa ya kak?",rekomendasi_paket
+"Minggu depan ada arisan di rumah, tamunya sekitar 20 orang. Mohon saranin paket menu yang cocok dengan dana 450.000.",rekomendasi_paket
+"Saya sudah beberapa kali beli dimsum original saja. Sekarang ingin coba kombinasi lain dengan bujet 80 ribu, apa yang kakak sarankan?",rekomendasi_paket
+"Suami saya tidak suka pedas dan anak-anak suka yang manis. Untuk berempat, paket apa yang pas dengan bujet 100k?",rekomendasi_paket
+"Temen-temen mau main ke kosan malem ini, kita nonton bareng. Pengen ngemil gurih sama manis, bujet 70rb buat 5 orang.",rekomendasi_paket
+"Besok ada syukuran kecil-kecilan di kantor. Belum tau mau pesen apa, ada paket favorit yang sering dipesan gak?",rekomendasi_paket
+Pacar saya ulang tahun besok dan dia suka tiramisu. Bisa kasih saran paket yang cocok dengan anggaran 90.000?,rekomendasi_paket
+"Ibu mertua mau datang, katanya suka yang gurih-gurih. Bingung pilih menu, bujet 120 ribu, kira-kira kombinasi apa ya?",rekomendasi_paket
+"Gaji belum turun jadi dompet lagi tipis. Bujet cuma 30k tapi pengen jajan enak, kak ada rekomendasi?",rekomendasi_paket
+"Kelas kami ada acara perpisahan kecil. Peserta 15 orang, dana terkumpul 300.000, tolong sarankan kombinasi menu yang paling pas.",rekomendasi_paket
+"Aku mau kasih kejutan buat sahabat yang ulang tahun. Pengennya mochi birthday plus sesuatu, bujet 75k, enaknya apa lagi?",rekomendasi_paket
+"Biasanya saya beli pangsit ayam saja. Kali ini ingin paket lengkap buat 3 orang, bujet 85 ribu, ada saran?",rekomendasi_paket
+"Tetangga mau ngumpul bikin pengajian ibu-ibu kecil. Sekitar 25 orang, bujet 500rb, mohon rekomendasi menu yang cocok ya kak.",rekomendasi_paket
+"Hari ini lagi gabut banget dan pengen ngemil. Gak suka pedes, bujet 50k, kombinasi apa yang paling enak?",rekomendasi_paket
+"Teman kantor minta traktir sebagai tanda terima kasih. Kami berenam, bujet 150rb, sebaiknya saya pesan paket apa ya?",rekomendasi_paket
+Saya baru pertama kali pesan di sini dan belum tahu menu mana yang enak. Boleh dikasih saran paket favorit?,rekomendasi_paket
+"Adik saya lagi sakit gigi tapi tetap ingin makanan enak. Untuk dua orang bujet 60 ribu, kira-kira yang lembut apa?",rekomendasi_paket
+pesenan blm dtg2,keluhan
+"kak orderan gw kapan dtg? kok lama bgt, udh lewat jam yg dijanjikan",keluhan
+"kok dimsum mentai nya kurang sih, ga sesuai yg gw pesen",keluhan
+yah mochinya penyok semua pas dibuka,keluhan
+"tiramisunya tumpah kemana2, box nya basah semua",keluhan
+"dimsum ori nya keras bgt, kyk udah kemaren",keluhan
+"kok dpt mochi birthday, padahal gw pesen mochi mix",keluhan
+"udh tf dr tadi pagi tp blm ada kabar diproses, gmn nih",keluhan
+chat gw dr kmrn gak dibales2 sm sekali,keluhan
+total tagihannya kok beda sm yg disebut di awal sih,keluhan
+"antre di gerai lama bgt, udh 40 menit blm dilayanin",keluhan
+"pangsit ayamnya asem, kyknya basi deh",keluhan
+dimsumnya dingin,keluhan
+"kecewa bgt, tiramis nya ga fresh",keluhan
+"dus nya sobek pas nyampe, isinya berantakan",keluhan
+"Selamat siang, pesanan saya belum tiba padahal sudah melewati jadwal yang dijanjikan.",keluhan
+Saya ingin menyampaikan bahwa pangsit ayam yang saya terima jumlahnya kurang dari pesanan.,keluhan
+"Mohon maaf, kemasan tiramisu yang saya terima dalam keadaan tumpah dan berantakan.",keluhan
+Mochi yang saya terima terasa keras dan tidak segar. Terima kasih atas perhatiannya.,keluhan
+Saya ingin menanyakan mengapa total tagihan saya berbeda dari yang disampaikan sebelumnya.,keluhan
+"Selamat malam, saya sudah membayar sejak pagi tetapi pesanan belum juga diproses.",keluhan
+"Pesan saya sejak kemarin belum ada balasan, mohon segera ditanggapi. Terima kasih.",keluhan
+Saya sudah mengantre lebih dari satu jam di gerai dan belum juga dilayani.,keluhan
+"Dimsum mentai yang saya terima berbau asam, saya khawatir sudah tidak layak dimakan.",keluhan
+"Selamat pagi, saya memesan dimsum keju namun yang datang justru dimsum original.",keluhan
+"Kami kurang puas, tiramisu yang datang sudah tidak dingin dan teksturnya lembek.",keluhan
+Saya kecewa dengan keterlambatan pesanan yang rencananya untuk acara ulang tahun keluarga.,keluhan
+"Selamat sore, kardus pesanan saya rusak dan beberapa dimsum menempel pada kemasan.",keluhan
+"Mohon penjelasan, jumlah mochi mix yang saya terima tidak sesuai dengan nota pesanan.",keluhan
+"Terima kasih sebelumnya, namun pelayanan di gerai tadi menurut saya sangat lambat.",keluhan
+pesenan blm sampe jg,keluhan
+dimsm nya dingin bgt,keluhan
+tiramsu nya cair semua,keluhan
+kok kurang 1 pangsit ayam,keluhan
+mochi mix nya salah bukan birthday,keluhan
+udh tf blm diproses,keluhan
+chat gk dibales2,keluhan
+totalnya kok beda sih,keluhan
+antri lama bgt dsni,keluhan
+dimsum mentai asm,keluhan
+kmasan bocor semua,keluhan
+orderan telat brp lama lg,keluhan
+mochi kras bgt,keluhan
+dimsum keju gk dtg,keluhan
+pangsit ayam bau gk enak,keluhan
+box nya penyok isinya ancur,keluhan
+tgihannya lbih drpd harusny,keluhan
+dah sejam antri blm dilayani,keluhan
+tiramsu ga fresh kyknya,keluhan
+kok dimsum ori nya cuma sedikit,keluhan
+KOK PESENAN AKU BELUM DATENG SIH!!,keluhan
+kaak dimsumnya dingin bgtt 😭,keluhan
+"Mochinya keras yaa, kecewa nih 😞",keluhan
+TIRAMISUNYA TUMPAH SEMUA 😡,keluhan
+Kak chatku kok di-read doang yaa,keluhan
+"Udah transfer dari tadi lohh, kapan diproses kaak?",keluhan
+Pangsit ayamnya kurang satu bgtt padahal udah dihitung 🙄,keluhan
+Kok total bayarnya beda sama yg kakak bilang yaa,keluhan
+"ANTRE DI GERAI LAMA BANGET, UDAH SETENGAH JAM!",keluhan
+"Dimsum mentainya asem deh kaak, kayaknya udah gak fresh 😕",keluhan
+Aku pesen mochi birthday kok yg dateng mochi mix yaa,keluhan
+"Pesenan telat bgtt, acaranya udah mau mulai nih 😤",keluhan
+"Kemasannya sobek kak, dimsum keju nya berceceran",keluhan
+Tiramis nya lembek & udah ga dingin yaa 😔,keluhan
+HALO?? DARI KEMARIN GA ADA YANG BALES,keluhan
+"Kaak, tagihanku kok jadi lebih banyak yaa",keluhan
+"Dimsum orinya keras banget, ga enak sama sekali 😞",keluhan
+"Nunggu di gerai lama banget yaa, kok blm dipanggil2",keluhan
+"Udah jam segini pesenan belum nyampe juga, gimana sih",keluhan
+"Mochi mixnya penyok semua kaak, dusnya basah 😭",keluhan
+"punten, pesenan abdi teh can sumping nepi ayeuna",keluhan
+"teh, dimsumna tiis pisan atuh pas nyampe",keluhan
+"mochinya atos pisan mah, kecewa abdi teh",keluhan
+"atuh tiramisuna tumpah kabeh, kumaha ieu",keluhan
+"kang, pangsit ayamna kurang hiji mah, padahal tos diitung",keluhan
+"dimsum mentainya asam mah, kayaknya teu fresh",keluhan
+abdi geus transfer ti isuk tapi can diproses atuh teh,keluhan
+chat abdi teh teu dibales-bales nepi ayeuna,keluhan
+totalna kunaon beda jeung nu disebutkeun tadi teh,keluhan
+"antri di gerai lila pisan atuh, geus sajam can dilayanan",keluhan
+"hatur nuhun tapi punten, pesen mochi birthday kok nu datang mochi mix mah",keluhan
+"pesenan telat pisan atuh, acara abdi geus rek mimiti",keluhan
+"kemasan dimsum keju na sobek, isina berantakan mah teh",keluhan
+"tiramisuna teu tiis deui, rasana ge aneh atuh",keluhan
+"dimsum orina teh kurang hiji box, kumaha kitu",keluhan
+"mochina remuk kabeh dina dus, punten kang kecewa",keluhan
+"pangsit ayamna ambeuna teu enak atuh, kayaknya geus lami",keluhan
+"orderan abdi telat dua jam mah, can sumping keneh",keluhan
+bayarna teh leuwih ti saharusna kayaknya mah,keluhan
+"dimsum keju nu dipesen teh, nu datang mah dimsum ori atuh",keluhan
+"Tadi pagi saya pesan dimsum untuk arisan. Sampai sekarang belum datang, padahal acaranya sudah mulai. Tolong dicek ya.",keluhan
+"Aku beli tiramisu buat ultah temen. Pas dibuka ternyata tumpah semua ke dus, jadi malu banget kasih ke dia.",keluhan
+"Kemarin saya pesan mochi mix dan dimsum keju. Yang datang cuma mochinya, dimsumnya tidak ada. Mohon kejelasannya.",keluhan
+"Dari pagi sudah transfer dan kirim bukti ke sini. Sampai sore belum ada yang membalas, pesanan juga belum jelas.",keluhan
+"Pas nyampe rumah dan dimakan, dimsum mentainya ternyata asam banget. Satu keluarga jadi gak jadi makan, sayang banget.",keluhan
+"Tadi aku antre di gerai hampir satu jam. Orang yang datang belakangan malah dilayani duluan, jadi kesel.",keluhan
+"Total yang disebutkan waktu pesan tidak sama dengan yang harus saya bayar. Selisihnya lumayan, tolong dijelaskan rinciannya.",keluhan
+"Pangsit ayam pesanan saya kurang. Tadi sudah saya hitung dua kali di rumah, dan memang tidak sesuai dengan yang dipesan.",keluhan
+Dusnya penyok dan bocor pas diterima. Mochi birthday yang saya pesan untuk acara jadi lengket dan tidak layak disajikan.,keluhan
+"Buat bekal anak, saya pesan dimsum ori. Pas dibuka sudah dingin dan keras, jadi anak saya tidak mau makan.",keluhan
+"Chat aku soal pesanan dari kemarin belum dibalas sama sekali. Padahal udah janji dikirim sore, jadi bingung nasibnya gimana.",keluhan
+"Yang datang dimsum keju, padahal saya pesan tiramisu classic. Sudah saya foto, mohon pesanan diganti sesuai yang saya minta.",keluhan
+"Pesanan saya dijanjikan sampai jam dua siang. Sekarang sudah sore dan belum ada kabar, padahal sudah saya tanyakan berkali-kali.",keluhan
+"Waktu buka dus, bau pangsit ayamnya agak basi. Untung belum sempat dimakan, tapi saya jadi ragu pesan lagi.",keluhan
+"Aku sudah bayar sesuai total yang dikirim, tapi di nota ada tambahan yang tidak dijelaskan sebelumnya. Mohon dicek.",keluhan
+"Mochi mix yang saya terima kerasnya seperti sudah lama disimpan. Padahal biasanya lembut, kali ini mengecewakan sekali.",keluhan
+"Tiramisunya tidak dingin sama sekali waktu sampai. Teksturnya juga sudah lembek, saya khawatir sudah terlalu lama di luar.",keluhan
+"Kami berempat antre di gerai hampir setengah jam. Tidak ada yang memberi tahu kapan pesanan siap, jadi kami bingung.",keluhan
+"Dua porsi dimsum mentai saya pesan tapi cuma datang satu. Tolong dicek kembali ya, saya sudah tunggu dari tadi.",keluhan
+"Hari ini kirimannya telat banget, padahal aku udah bilang butuhnya sebelum makan siang. Akhirnya tamu keburu pulang.",keluhan
+ibukota australia itu sydney bukan sih,lainnya
+"Selamat siang, apakah Anda mengetahui berita terbaru mengenai harga BBM hari ini?",lainnya
+gunung tertinggi di dunia apa ya,lainnya
+"Maaf mengganggu, bisakah dijelaskan apa penyebab terjadinya gerhana bulan?",lainnya
+hari ini hujan gak ya di sumedang,lainnya
+"Prakiraan cuaca besok untuk wilayah Jawa Barat bagaimana, ya?",lainnya
+semalem persib menang gak sih,lainnya
+Boleh tahu film apa yang sedang ramai ditonton minggu ini?,lainnya
+bantuin bikin puisi tentang hujan dong kak,lainnya
+Saya butuh bantuan mengerjakan soal matematika kelas sembilan tentang persamaan linear.,lainnya
+kak bisa bantuin coding python buat kalkulator sederhana gak,lainnya
+tolong buatkan esai singkat tentang pentingnya menjaga lingkungan sekitar,lainnya
+isiin pulsa dong kak,lainnya
+"Selamat sore, apakah di sini melayani top up saldo dompet digital?",lainnya
+bisa bayarin token listrik gak kak,lainnya
+jasa servis hp ada gak sih,lainnya
+cara bikin mochi biar kenyal gimana sih,lainnya
+Saya ingin tahu resep tiramisu yang mudah dibuat sendiri di rumah.,lainnya
+gaji karyawan di sini brp ya kak,lainnya
+Apakah ada lowongan pekerjaan untuk bagian produksi dimsum?,lainnya
+resep pangsit ayam yg renyah dong,lainnya
+kalo bikin saus mentai sendiri di rumah gimana caranya,lainnya
+halo kak,lainnya
+p kak,lainnya
+makasih ya kak,lainnya
+"Baik, terima kasih atas bantuannya.",lainnya
+oke siap kak,lainnya
+"Dapatkan pinjaman online cepat cair tanpa jaminan, klik tautan berikut sekarang juga!",lainnya
+"jual followers ig murah kak, cek bio kami ya",lainnya
+Kami menawarkan jasa pembuatan website toko online dengan harga terjangkau.,lainnya
+presiden amrik skrg sp,lainnya
+brita trending hri ini apa,lainnya
+jmlh provinsi indonesia brp,lainnya
+cuaca sumedang hr ini ujan gk,lainnya
+skor persib smalem brp,lainnya
+film horor trbaru apa,lainnya
+bntuin tgs mtk dong,lainnya
+bikinin puisi ttg ibu,lainnya
+cara bikin web html gmn,lainnya
+isi pulsa 20rb bisa gk,lainnya
+top up ml dmn ya,lainnya
+resep dimsm mentai dong,lainnya
+cara bkin tiramsu gmn,lainnya
+ada loker gk,lainnya
+gaji krywn brp,lainnya
+hlo kak,lainnya
+mksh kak,lainnya
+sipp kak,lainnya
+jual followers murah cek bio,lainnya
+p ka,lainnya
+SIAPA SIH JUARA PIALA DUNIA TAHUN KEMARIN??,lainnya
+Kaak bantuin bikin puisi buat pacar dongg 😭,lainnya
+"HUJAN DERES BGTT yaa sumedang hari ini, besok cerah gak sih",lainnya
+Yaa ampun skor timnas semalem bikin deg-degan bgtt 😂,lainnya
+Kak bisa top up diamond game gak yaa??,lainnya
+"PULSA SAYA HABIS, BISA ISIIN GAK?",lainnya
+Kaak resep mochi isi coklat gimana sihh 🙏,lainnya
+Ada LOWONGAN gak yaa buat anak SMA??,lainnya
+"Gajinya brp sih kaak kalo kerja disini, penasaran bgtt",lainnya
+Halooo kaaak 😊,lainnya
+MAKASIHH YAA KAK 🙏,lainnya
+Siaapp kaak,lainnya
+"Bantuin tugas bahasa inggris dong yaa, cuma 5 soal kok",lainnya
+COBAIN INVESTASI CRYPTO UNTUNG TIAP HARI!! DAFTAR SEKARANG 🚀,lainnya
+Kak rekomendasi lagu galau yg lagi hits apa yaa 🎧,lainnya
+Gempa kemarin di mana sih kaak??,lainnya
+Cara bikin saus mentai gimana yaa kaak,lainnya
+Kak bisa benerin error javascript gak?? ribet bgtt 😩,lainnya
+Order jasa desain logo murah!! hubungi kami yaa,lainnya
+OKE SIAP KAAK 👍,lainnya
+"punten, cuaca isuk bakal hujan teu ya teh",lainnya
+"atuh teh, juara liga inggris tahun kamari saha?",lainnya
+hatur nuhun nya teh,lainnya
+"sok atuh teh, siap",lainnya
+"punten, ari presiden sekarang teh saha nya",lainnya
+teh bantuin atuh bikin puisi pikeun ibu,lainnya
+aya lowongan kerja teu teh di dieu mah,lainnya
+gajih damel di dieu teh sabaraha nya?,lainnya
+"cara nyieun mochi teh kumaha atuh, hayang nyobaan di imah",lainnya
+"punten teh, bisa isi pulsa teu mah",lainnya
+"wios teh, abdi ngan hoyong nanya resep dimsum keju",lainnya
+"halo teh, punten ganggu",lainnya
+"teh, filem naon nu keur rame di bioskop ayeuna?",lainnya
+atuh bantuin coding php ieu error mulu teh,lainnya
+hatur nuhun pisan atuh,lainnya
+"teh, naon beritana bensin naek teu?",lainnya
+teh bisa top up saldo ojol teu mah,lainnya
+"Punten, mau nawarin paket internet murah teh, hubungi kami nya",lainnya
+"resep tiramisu mah kumaha teh, hayang nyieun sorangan",lainnya
+pasti persib meunang teu ya wengi ieu teh,lainnya
+"Anak saya lagi ada tugas sekolah tentang daur air. Bisa tolong jelasin singkat proses terjadinya hujan, soalnya saya lupa pelajarannya.",lainnya
+Besok saya mau ikut lomba puisi di sekolah. Tolong buatin puisi tentang persahabatan yang tidak terlalu panjang ya.,lainnya
+"Kemarin saya nonton pertandingan bola sampai larut malam. Menurut kamu, tim mana yang bakal juara tahun ini?",lainnya
+"Saya baru belajar bikin aplikasi sederhana, tapi kodenya error terus. Bisa bantu cek kode javascript saya?",lainnya
+Hp saya lagi habis pulsa padahal harus menghubungi dosen. Bisa tolong isiin pulsa dulu nanti saya ganti?,lainnya
+Saya lagi cari kerja sambilan setelah lulus sekolah. Ada lowongan buat bagian dapur atau kasir di sini gak?,lainnya
+Saya pengen belajar bikin mochi sendiri di rumah buat anak. Bahan dan alat apa aja yang perlu disiapkan?,lainnya
+Tadi pagi saya baca berita soal kenaikan harga beras. Menurut kamu kenapa harganya bisa naik terus ya?,lainnya
+"Selamat sore, saya penasaran soal pekerjaan di tempat ini. Kira-kira gaji untuk karyawan baru berapa?",lainnya
+Saya mau liburan ke Bandung akhir pekan ini. Cuaca minggu ini kira-kira cerah atau hujan ya?,lainnya
+Teman saya mau wisuda besok dan saya bingung nulis ucapan. Bisa bantu buatin kata-kata yang lucu?,lainnya
+Saya mau top up saldo dompet digital tapi aplikasinya lagi error. Bisa dibantu lewat sini gak?,lainnya
+"Maaf ganggu malam-malam. Tadi saya salah kirim chat, ternyata bukan ke sini. Mohon dimaklumi ya.",lainnya
+Terima kasih banyak ya atas obrolannya tadi. Semoga usahanya makin lancar dan sukses terus.,lainnya
+"Saya punya toko online baju dan lagi cari reseller baru. Gabung yuk, bisa dikerjakan dari rumah!",lainnya
+Dulu saya pernah coba bikin dimsum mentai di rumah tapi saosnya pecah. Ada resep yang benar gak?,lainnya
+Tadi di tv ada acara masak yang seru banget. Kamu tahu gak siapa juri tetapnya?,lainnya
+Saya lagi bikin skripsi tentang UMKM dan butuh referensi jurnal. Bisa tolong carikan judul yang relevan?,lainnya
+Besok ujian bahasa Indonesia dan saya belum paham majas. Bisa kasih contoh majas hiperbola dan personifikasi?,lainnya
+"Nanti saya kabari lagi kalau urusannya sudah selesai. Terima kasih ya, sampai jumpa.",lainnya

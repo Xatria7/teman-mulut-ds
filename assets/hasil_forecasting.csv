@@ -1,0 +1,4 @@
+Model,MAE latih,MAE uji,RMSE uji
+Linear Regression,4.879,4.82,5.904
+Baseline (rata-rata 7 hari),5.427,5.182,6.696
+Random Forest,3.522,5.696,7.284

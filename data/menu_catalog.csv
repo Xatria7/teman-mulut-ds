@@ -1,0 +1,9 @@
+menu_id,name,alias,category,price,price_source,is_spicy,is_sweet,description
+MOCHI_MIX,Mochi Mix,mochi mix;mochi campur,mochi,20000,disebut_wawancara,0,1,Mochi isi campur beberapa rasa
+MOCHI_BIRTHDAY,Mochi Birthday,mochi ultah;mochi birthday,mochi,40000,disebut_wawancara,0,1,Mochi varian perayaan ulang tahun
+MOCHI_TIRAMISU,Mochi Tiramisu,mochi tiramisu,mochi,25000,asumsi_dummy,0,1,Mochi isi tiramisu
+DIMSUM_ORIGINAL,Dimsum Original,dimsum ori;dimsum original,dimsum,20000,asumsi_dummy,0,0,Dimsum ayam rasa original
+DIMSUM_MENTAI,Dimsum Mentai,dimsum mentai;mentai,dimsum,30000,disebut_wawancara,1,0,Dimsum dengan saus mentai
+DIMSUM_KEJU,Dimsum Keju,dimsum keju;keju,dimsum,25000,asumsi_dummy,0,0,Dimsum isi keju
+PANGSIT_AYAM,Pangsit Ayam,pangsit;pangsit ayam,pangsit,18000,asumsi_dummy,0,0,Pangsit isi ayam
+TIRAMISU_CLASSIC,Tiramisu Classic,tiramisu;tiramisu classic,dessert,15000,disebut_wawancara,0,1,Tiramisu klasik porsi cup

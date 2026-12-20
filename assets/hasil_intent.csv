@@ -1,0 +1,4 @@
+Model,F1 macro CV (latih),F1 macro uji,Akurasi uji
+TF-IDF + Linear SVM,0.908,0.943,0.945
+TF-IDF + Logistic Regression,0.886,0.915,0.918
+TF-IDF + Naive Bayes,0.787,0.838,0.845
