@@ -13,6 +13,7 @@ Seluruh data default adalah DATA DUMMY / SINTETIS hasil simulasi, bukan data his
 from __future__ import annotations
 
 from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit
 
 import numpy as np
 import pandas as pd
@@ -79,6 +80,112 @@ def normalize_transactions(df: pd.DataFrame) -> pd.DataFrame:
     out["qty"] = out["qty"].astype(int)
     out["total_price"] = out["total_price"].astype(int)
     return out
+
+
+def flatten_pos_transactions(records, products=None) -> pd.DataFrame:
+    """Ubah JSON bersarang dari backend teman-mulut-pos menjadi tabel transaksi datar."""
+    cols = REQUIRED_COLS + ["channel", "hour"]
+    if isinstance(records, dict):
+        records = records.get("data", [records])
+    if not records:
+        return pd.DataFrame(columns=cols)
+
+    # Bangun mapping sku -> category dari payload GET /api/v1/products
+    sku_cat: dict[str, str] = {}
+    prod_list = products.get("data", products) if isinstance(products, dict) else products
+    if isinstance(prod_list, list):
+        for prod in prod_list:
+            if not isinstance(prod, dict):
+                continue
+            sku = str(prod.get("sku") or "").strip()
+            if not sku:
+                continue
+            raw_cat = prod.get("category")
+            if isinstance(raw_cat, dict):
+                raw_cat = raw_cat.get("name") or raw_cat.get("slug") or ""
+            cat = str(raw_cat or "").strip().lower() or "lainnya"
+            sku_cat[sku] = cat
+
+    rows = []
+    for trx in records:
+        if not isinstance(trx, dict):
+            continue
+
+        # Fallback bila payload sudah berbentuk tabel datar tanpa nested items
+        if "items" not in trx and "item_name" in trx:
+            rows.append(trx)
+            continue
+
+        payment = trx.get("payment")
+        if not isinstance(payment, dict):
+            payment = {}
+        raw_status = payment.get("status")
+        pay_status = str(raw_status).strip().lower() if raw_status is not None and str(raw_status).strip() else "paid"
+        if pay_status != "paid":
+            continue
+
+        raw_method = payment.get("method") or trx.get("payment_method")
+        pay_method = str(raw_method).strip().lower() if raw_method is not None and str(raw_method).strip() else "lainnya"
+
+        raw_channel = trx.get("channel")
+        channel = str(raw_channel).strip().lower() if raw_channel is not None and str(raw_channel).strip() else "pos"
+
+        trx_id = str(trx.get("id") or trx.get("transaction_id") or "").strip()
+
+        raw_dt = trx.get("createdAt") or trx.get("date")
+        ts = pd.to_datetime(raw_dt, utc=True, errors="coerce")
+        if pd.notna(ts):
+            ts_wib = ts.tz_convert("Asia/Jakarta")
+            trx_date = ts_wib.tz_localize(None).normalize()
+            trx_hour = int(ts_wib.hour)
+        else:
+            trx_date = pd.NaT
+            trx_hour = np.nan
+
+        items = trx.get("items") or []
+        if not isinstance(items, list):
+            continue
+
+        for it in items:
+            if not isinstance(it, dict):
+                continue
+            sku = str(it.get("sku") or "").strip()
+            name = str(it.get("name") or it.get("item_name") or "").strip()
+            variant = str(it.get("variant") or "").strip()
+            if variant and variant.lower() not in name.lower():
+                item_name = f"{name} ({variant})" if name else variant
+            else:
+                item_name = name
+
+            raw_item_cat = it.get("category")
+            fallback_cat = str(raw_item_cat).strip().lower() if raw_item_cat is not None and str(raw_item_cat).strip() else "lainnya"
+            category = sku_cat.get(sku, fallback_cat)
+
+            qty = pd.to_numeric(it.get("qty"), errors="coerce")
+            subtotal = it.get("subtotal")
+            if subtotal is None:
+                price = pd.to_numeric(it.get("price"), errors="coerce")
+                total_price = (qty * price) if pd.notna(qty) and pd.notna(price) else it.get("total_price")
+            else:
+                total_price = subtotal
+
+            rows.append(
+                {
+                    "transaction_id": trx_id,
+                    "date": trx_date,
+                    "hour": trx_hour,
+                    "channel": channel,
+                    "item_name": item_name,
+                    "category": category,
+                    "qty": qty,
+                    "total_price": total_price,
+                    "payment_method": pay_method,
+                }
+            )
+
+    if not rows:
+        return pd.DataFrame(columns=cols)
+    return pd.DataFrame(rows)
 
 
 @st.cache_data
@@ -328,18 +435,62 @@ with st.sidebar:
             "Endpoint API Transaksi (GET)",
             placeholder="https://backend-pos.onrender.com/api/v1/transactions",
         )
-        if st.button("Ambil Data dari API") and api_url.strip():
-            try:
-                resp = requests.get(api_url.strip(), timeout=10)
-                resp.raise_for_status()
-                payload = resp.json()
-                records = payload.get("data", payload) if isinstance(payload, dict) else payload
-                api_df = normalize_transactions(pd.DataFrame(records))
-                df = api_df
-                source_label = f"API POS Live ({len(api_df)} baris)"
-                st.success(f"Terhubung! Memuat {len(api_df)} baris transaksi dari API.")
-            except Exception as exc:
-                st.error(f"Gagal mengambil data API: {exc}. Menampilkan data default sebagai cadangan.")
+        api_user = st.text_input("Username (Basic Auth)", key="api_user")
+        api_pass = st.text_input("Password (Basic Auth)", type="password", key="api_pass")
+        b1, b2 = st.columns(2)
+        fetch_clicked = b1.button("Ambil Data dari API")
+        reset_clicked = b2.button("Reset Data API")
+
+        if reset_clicked:
+            st.session_state.pop("api_df", None)
+            st.session_state.pop("api_source_label", None)
+            st.info("Data API direset. Menampilkan data default.")
+
+        if fetch_clicked:
+            if not api_url.strip():
+                st.warning("Masukkan URL endpoint API transaksi terlebih dahulu.")
+            else:
+                try:
+                    tx_url = api_url.strip()
+                    auth = (api_user.strip(), api_pass) if (api_user.strip() or api_pass) else None
+
+                    resp = requests.get(tx_url, auth=auth, timeout=15)
+                    resp.raise_for_status()
+                    payload = resp.json()
+                    records = payload.get("data", payload) if isinstance(payload, dict) else payload
+
+                    # Ambil katalog /products secara aman agar gagal /products tidak menggagalkan transaksi
+                    products = None
+                    try:
+                        parts = urlsplit(tx_url)
+                        clean_path = parts.path.rstrip("/")
+                        if clean_path.endswith("/transactions"):
+                            prod_path = clean_path[: -len("/transactions")] + "/products"
+                        else:
+                            prod_path = "/api/v1/products"
+                        prod_url = urlunsplit((parts.scheme, parts.netloc, prod_path, "", ""))
+                        prod_resp = requests.get(prod_url, auth=auth, timeout=10)
+                        prod_resp.raise_for_status()
+                        products = prod_resp.json()
+                    except Exception as prod_exc:
+                        st.warning(
+                            f"Katalog `/products` gagal dimuat ({prod_exc}); kategori memakai fallback 'lainnya'."
+                        )
+
+                    flat_df = flatten_pos_transactions(records, products=products)
+                    api_df = normalize_transactions(flat_df)
+                    if api_df.empty:
+                        st.warning("Tidak ada transaksi berstatus 'paid' dari API.")
+                    else:
+                        st.session_state["api_df"] = api_df
+                        st.session_state["api_source_label"] = f"API POS Live ({len(api_df)} baris)"
+                        st.success(f"Terhubung! Memuat {len(api_df)} baris transaksi berstatus paid dari API.")
+                except Exception as exc:
+                    st.error(f"Gagal mengambil data API: {exc}. Menampilkan data sebelumnya/default sebagai cadangan.")
+
+        if "api_df" in st.session_state and not st.session_state["api_df"].empty:
+            df = st.session_state["api_df"].copy()
+            source_label = st.session_state.get("api_source_label", f"API POS Live ({len(df)} baris)")
 
     st.caption(f"**Sumber aktif:** {source_label}")
     st.divider()
