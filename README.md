@@ -119,4 +119,4 @@ Buka browser ke `http://localhost:8501`.
 3. Pilih repositori, branch utama (`main`), dan path file `app.py` (atau `data-science/app.py` jika berada di subfolder).
 4. Klik **Deploy** dan bagikan tautan *live* ke tim Full-Stack untuk diintegrasikan ke Web POS.
 
-**Tautan Dasbor Live:** `[Isi tautan Streamlit Community Cloud setelah deploy]`
+**Tautan Dasbor Live:** `https://teman-mulut-ds.streamlit.app/
